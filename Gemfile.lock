@@ -129,6 +129,7 @@ GEM
     libv8-node (16.10.0.0-x86_64-linux)
     libv8-node (16.10.0.0-x86_64-linux-musl)
     logger (1.7.0)
+    mini_portile2 (2.8.9)
     mini_racer (0.6.3)
       libv8-node (~> 16.10.0.0)
     minitest (6.0.6)
@@ -141,6 +142,9 @@ GEM
     namae (1.2.0)
       racc (~> 1.7)
     nio4r (2.7.5)
+    nokogiri (1.19.3)
+      mini_portile2 (~> 2.8.2)
+      racc (~> 1.4)
     nokogiri (1.19.3-aarch64-linux-gnu)
       racc (~> 1.4)
     nokogiri (1.19.3-aarch64-linux-musl)
@@ -221,7 +225,7 @@ PLATFORMS
 DEPENDENCIES
   bibmarkdown (~> 2.0.0)
   bibtex-ruby
-  bundler (~> 4.1, >= 4.1.1)
+  bundler (~> 4.1, >= 4.1.2)
   citeproc-ruby (>= 2.1.8)
   csl-styles
   execjs
@@ -236,4 +240,4 @@ DEPENDENCIES
   sskatex
 
 BUNDLED WITH
-  4.1.1
+  4.1.2
